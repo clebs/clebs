@@ -7,7 +7,7 @@
 - 💼 Senior Software Engineer at [Red Hat][red-hat].
 - 🚢 Contributor to [Kubernetes][Kubernetes], [Zig][Zig], [Ghostty][Ghostty] and [NixOS][NixOS]
 - 🔭 [Nixpkgs][Nixpkgs] Maintainer.
-- 💬 Ask me about [Kubernetes][kubernetes], [NixOS][NixOS], Go, Zig and Open Source.
+- 💬 Ask me about [Kubernetes][kubernetes], [NixOS][NixOS], Go, systems programming and Open Source.
 - 😄 Pronouns: he/him
 - ⚡ Fun Fact: I live in the terminal 💻
 - 📫 Reach out to me on [Bluesky][bluesky] or [LinkedIn][linkedin].
